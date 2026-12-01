@@ -1,0 +1,10 @@
+/target/
+/work/
+/dist/
+*.dlc
+*.mp3
+voices/
+*.rpf
+*.exe
+*.dll
+decisions.tsv
